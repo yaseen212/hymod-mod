@@ -1,0 +1,14 @@
+# إعدادات HyMod الأساسية
+language: ar
+currency:
+  name: "Hy"
+  symbol: "Hy"
+  starting-balance: 100.0
+modules:
+  ranks: true
+  essentials: true
+  economy: true
+  coreprotect: true
+  world: true
+  anticheat: true
+  performance: true

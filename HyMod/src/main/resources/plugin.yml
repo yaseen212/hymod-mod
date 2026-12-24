@@ -1,0 +1,21 @@
+name: HyMod
+version: 1.0.0
+main: com.dev.hymod.Main
+api-version: '1.21'
+author: HyMod Dev
+description: HyMod - All-in-one Server Management Suite with Hy Currency & Interactive Admin Device
+
+commands:
+  hymod:
+    description: الحصول على جهاز HyMod أو فتح قائمة الإدارة
+    permission: hymod.admin
+    aliases: [hm]
+  hy:
+    description: عرض رصيد عملات Hy أو التحويل والإدارة
+    aliases: [balance, bal, money]
+  setspawn:
+    description: تحديد نقطة الـ Spawn
+    permission: hymod.admin.setspawn
+  spawn:
+    description: الانتقال إلى نقطة الـ Spawn
+    permission: hymod.spawn
